@@ -258,9 +258,9 @@ We’re especially proud of our “mu-aushups”: authors and musicians appearin
 				'sponsors_note' => array( 'Sponsor note', 'textarea', 'Sponsors keep this festival free for everyone. Email <a href="mailto:wordofsouthfestival@gmail.com">wordofsouthfestival@gmail.com</a> to find out how.', '' ),
 			),
 			'Header and footer' => array(
-				'site_promo' => array( 'Top strip message', 'text', 'The 2027 lineup is here.', 'These apply to every redesigned page.' ),
-				'site_promo_link' => array( 'Top strip link', 'text', 'See who’s coming', '' ),
-				'site_promo_url' => array( 'Top strip link address', 'text', '/artists/', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
+				'site_promo' => array( 'Top strip message', 'text', 'Sign up to win prizes and for exclusive updates about this year’s festival', 'These apply to every redesigned page.' ),
+				'site_promo_link' => array( 'Top strip link', 'text', 'Sign up', '' ),
+				'site_promo_url' => array( 'Top strip link address', 'text', '/sign-up-for-updates/', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
 				'site_tickets' => array( 'Tickets button label', 'text', 'Tickets', '' ),
 				'site_tickets_url' => array( 'Tickets button link', 'text', '/tickets/', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
 				'site_footer' => array( 'Footer links', 'textarea', 'Contact | /contact/
