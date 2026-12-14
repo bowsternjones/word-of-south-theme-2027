@@ -1,0 +1,144 @@
+/* Sign-up for updates (page-signup-2027.php). The Ninja Form is the page content. */
+
+.signup-page { background: var(--paper, #FBF6FA); min-height: 60vh; }
+
+.signup-wrap {
+	max-width: 760px;
+	margin: 0 auto;
+	padding: clamp(48px, 7vw, 96px) var(--gutter, 20px) clamp(64px, 8vw, 120px);
+}
+
+.signup-title {
+	font-family: "Barlow Condensed", "Arial Narrow", sans-serif !important;
+	font-weight: 800;
+	font-size: clamp(3.4rem, 6vw, 6rem);
+	line-height: .95;
+	text-transform: uppercase;
+	color: var(--ink-plum, #23013A);
+	margin: 0 0 24px;
+}
+
+.signup-body > p:first-child {
+	font-family: "DM Serif Display", serif;
+	font-style: italic;
+	font-size: clamp(2rem, 2.8vw, 2.6rem);
+	color: var(--bracket-magenta, #E20280);
+	margin: 0 0 16px;
+	line-height: 1.2;
+}
+
+.signup-body > p {
+	font-family: "Work Sans", sans-serif;
+	font-size: 18px;
+	line-height: 1.6;
+	color: var(--ink-plum, #23013A);
+}
+
+/* Form fields */
+.signup-body .nf-form-cont { margin-top: 32px; }
+.signup-body .nf-field-label label,
+.signup-body label {
+	font-family: "Work Sans", sans-serif !important;
+	font-size: 13px !important;
+	font-weight: 700 !important;
+	letter-spacing: .12em;
+	text-transform: uppercase;
+	color: var(--ink-plum, #23013A) !important;
+	margin-bottom: 8px;
+}
+
+.signup-body .nf-field-container { margin-bottom: 22px !important; }
+
+.signup-body input[type="text"],
+.signup-body input[type="email"] {
+	width: 100% !important;
+	box-sizing: border-box;
+	padding: 16px 18px !important;
+	border: 2px solid var(--ink-plum, #23013A) !important;
+	border-radius: 0 !important;
+	background: #fff !important;
+	font-family: "Work Sans", sans-serif !important;
+	font-size: 17px !important;
+	color: var(--ink-plum, #23013A) !important;
+	box-shadow: none !important;
+}
+
+.signup-body input[type="text"]:focus,
+.signup-body input[type="email"]:focus {
+	outline: 3px solid var(--bracket-magenta, #E20280);
+	outline-offset: 2px;
+}
+
+/* Submit: magenta pill, same as the site buttons */
+.signup-body input[type="button"],
+.signup-body input[type="submit"],
+.signup-body .nf-element[type="button"] {
+	display: inline-block;
+	padding: 16px 40px !important;
+	border: 0 !important;
+	border-radius: 999px !important;
+	background: var(--bracket-magenta, #E20280) !important;
+	color: #fff !important;
+	font-family: "Barlow Condensed", "Arial Narrow", sans-serif !important;
+	font-weight: 800 !important;
+	font-size: 20px !important;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+	cursor: pointer;
+	transition: background-color .2s ease;
+}
+
+.signup-body input[type="button"]:hover,
+.signup-body input[type="submit"]:hover {
+	background: var(--ink-plum, #23013A) !important;
+}
+
+.signup-body .nf-error-msg,
+.signup-body .nf-error-field-errors { color: var(--bracket-magenta, #E20280) !important; font-family: "Work Sans", sans-serif; }
+
+@media (max-width: 767px) {
+	.signup-title { font-size: 3.2rem; }
+}
+
+/* Heading inside the form content ("You Could Win a VIP Prize Pack!"): same style as the other 2027 subheads. */
+.signup-body h2,
+.signup-body h3 {
+	font-family: "DM Serif Display", serif !important;
+	font-style: normal !important;
+	font-weight: 400 !important;
+	font-size: clamp(2.2rem, 3vw, 2.8rem) !important;
+	line-height: 1.15 !important;
+	color: var(--bracket-magenta, #E20280) !important;
+	margin: 0 0 16px !important;
+}
+
+/* Privacy copy under the form: upright, smaller. */
+.signup-wrap ~ *,
+.signup-body + * {
+	font-style: normal;
+}
+.signup-body em,
+.signup-body i { font-style: normal; }
+
+/* Submit button: text centred vertically and horizontally; hover matches the site's pink hover (#a80160). */
+.signup-body input#nf-field-6,
+.signup-body input.nf-element[type="button"] {
+	height: 56px !important;
+	min-width: 180px;
+	padding: 0 40px !important;
+	line-height: 56px !important;
+	text-align: center !important;
+	vertical-align: middle;
+	box-sizing: border-box;
+	background: var(--bracket-magenta, #E20280) !important;
+	color: #fff !important;
+	transition: background-color .2s ease;
+}
+
+.signup-body input#nf-field-6:hover,
+.signup-body input#nf-field-6:focus,
+.signup-body input.nf-element[type="button"]:hover,
+.signup-body input.nf-element[type="button"]:focus {
+	background: #a80160 !important;
+	color: #fff !important;
+}

@@ -1,0 +1,64 @@
+/* Membership and Sustaining Members pages. Builds on home-2027.css. */
+.w27 .w27-main h2.w27-display { font-size: clamp(2.6rem, 4.4vw, 4.6rem); color: var(--ink-plum); }
+.w27 [id] { scroll-margin-top: calc(var(--header-h) + 16px); }
+.w27 .m-pay .w27-btn { width: 100%; cursor: pointer; }
+.w27 .m-pay .w27-btn--ghost, .w27 .m-pay .w27-btn--outline { background: transparent; }
+.w27 .m-pay .w27-btn--ghost:hover:enabled { background: #fff; }
+.w27 .m-pay .w27-btn--outline:hover:enabled { background: var(--ink-plum); }
+.w27 .m-pay .w27-btn:disabled { opacity: .55; cursor: progress; }
+.w27 .m-buy { display: grid; gap: 12px; align-content: start; }
+.w27 .m-lede { font-size: 24px; line-height: 1.45; max-width: 55ch; }
+.w27 .m-price { margin: 0; font-size: clamp(4rem, 8vw, 7.5rem); }
+
+.w27 .m-intro { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: end; padding: 130px var(--gutter) 80px; }
+.w27 .m-intro h1 { font-size: clamp(3.4rem, 7.4vw, 7rem); }
+
+.w27 .m-perks { padding: var(--section) var(--gutter); }
+.w27 .m-perks ul { list-style: none; margin: 40px 0 0; padding: 0; }
+.w27 .m-perks li { padding: 20px 0; border-top: 3px solid var(--paper-2); font-size: clamp(2rem, 4.6vw, 4.4rem); color: var(--ink-plum); }
+.w27 .m-perks li:nth-child(1) { color: var(--bracket-magenta); }
+.w27 .m-perks li:nth-child(3) { color: var(--teal-deep); }
+
+.w27 .m-list { list-style: none; margin: 18px 0 0; padding: 0; }
+.w27 .m-list li { padding: 10px 0; border-top: 1px solid color-mix(in srgb, currentColor 28%, transparent); }
+
+.w27 .m-levelhead { background: var(--ink-plum); padding: 56px var(--gutter) 32px; clip-path: polygon(80px 0, 100% 30px, 100% 100%, 0 100%); }
+.w27 .w27-main .m-levelhead h2.w27-display { color: #fff; }
+.w27 .m-band { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: clamp(24px, 4vw, 64px); padding: clamp(48px, 6vw, 96px) var(--gutter); background: var(--bracket-magenta); color: #fff; --focus: #fff; }
+.w27 .m-band--500 { background: var(--gold); color: var(--ink-plum); --focus: var(--ink-plum); }
+.w27 .m-band--1000 { background: var(--teal); color: var(--ink-plum); --focus: var(--ink-plum); }
+.w27 .m-band h3 { margin: 8px 0 0; font-size: 2.4rem; }
+.w27 .m-band .m-list { margin: 0; }
+.w27 .m-under { margin: 20px 0 0; }
+
+.w27 .m-fee { padding-top: 40px; max-width: 70ch; font-size: 16px; }
+/* Full-width under the levels, with the same padding as the bands above it. */
+.w27 #levels > .m-fee { max-width: none; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: start; padding: clamp(48px, 6vw, 96px) var(--gutter); }
+.w27 #levels > .m-fee > img { grid-column: 1 / -1; }
+@media (max-width: 999px) {
+	.w27 #levels > .m-fee { grid-template-columns: 1fr; }
+}
+.w27 .m-fee a, .w27 .m-list a { text-underline-offset: 3px; font-weight: 700; }
+
+.w27 .m-gift { padding: var(--section) var(--gutter); background: var(--ink-plum-deep); color: #fff; text-align: center; }
+.w27 .w27-main .m-gift h2.w27-display { color: #fff; max-width: 20ch; margin: 0 auto 20px; }
+.w27 .m-gift p { margin: 0 auto 32px; max-width: 55ch; }
+.w27 .m-check { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 80px); padding: var(--section) var(--gutter); }
+.w27 .m-check address { margin-top: 24px; font-style: normal; font-weight: 700; font-size: 26px; }
+.w27 .m-privacy { font-size: 15px; color: var(--text-soft); }
+
+/* Sustaining Members names page */
+.w27 .n-head { padding: 140px var(--gutter) 8px; }
+.w27 .n-head h1 { font-size: clamp(3rem, 7vw, 6.5rem); max-width: 16ch; color: var(--ink-plum); }
+.w27 .n-names { padding: 24px var(--gutter) var(--section); }
+.w27 .n-names h4 { margin: 64px 0 24px; padding: 20px 24px; background: var(--ink-plum); color: #fff; border-bottom: 8px solid var(--bracket-magenta); font-family: var(--font-display); font-weight: 800; text-transform: uppercase; line-height: .9; font-size: clamp(2.6rem, 4.4vw, 4.6rem); }
+.w27 .n-names ul { list-style: none; margin: 0; padding: 0; }
+.w27 .n-names li { padding: 6px 0; }
+.w27 .n-names .wp-block-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); column-gap: 40px; }
+.w27 .n-join { padding: 64px var(--gutter); text-align: center; background: var(--paper-2); }
+
+@media (max-width: 999px) {
+	.w27 .m-intro, .w27 .m-band, .w27 .m-check { grid-template-columns: 1fr; }
+	.w27 .m-intro { padding-top: 110px; }
+	.w27 .m-levelhead { clip-path: polygon(40px 0, 100% 18px, 100% 100%, 0 100%); padding-left: 56px; }
+}

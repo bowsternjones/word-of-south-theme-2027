@@ -1,0 +1,18 @@
+/* Venue 2027 (page-venue-2027.php). Builds on home-2027.css. */
+.w27 .v-top { padding: 76px var(--gutter) 40px clamp(20px, 18vw, 260px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; }
+.w27 .v-top h1 { font-size: clamp(3.6rem, 8.4vw, 8rem); max-width: 10ch; margin: 0; }
+.w27 .v-top__text p { margin: 0; max-width: 52ch; font-size: 19px; line-height: 1.6; }
+.w27 .v-top__text a, .w27 .v-qa__item a { color: var(--magenta-deep); font-weight: 700; text-underline-offset: 3px; }
+
+.w27 .v-faq { background: var(--ink-plum); color: #fff; padding: var(--section) var(--gutter); }
+.w27 .v-faq h2.w27-display { font-size: clamp(2.6rem, 4.4vw, 4.6rem); color: #fff; margin: 0 0 40px; max-width: 18ch; }
+.w27 .v-qa { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(32px, 5vw, 80px); }
+.w27 .v-qa__item { padding: 26px 0; border-top: 2px solid rgba(255, 255, 255, .18); }
+.w27 .v-qa dt { font-family: var(--font-display); font-weight: 800; font-size: 26px; line-height: 1.15; text-transform: uppercase; letter-spacing: .02em; color: var(--gold); margin: 0 0 12px; }
+.w27 .v-qa dd { margin: 0; font-size: 18px; line-height: 1.6; color: #E9DDF1; }
+.w27 .v-qa dd a { color: var(--gold); }
+
+@media (max-width: 999px) {
+	.w27 .v-top { padding-left: var(--gutter); padding-top: 110px; }
+	.w27 .v-qa { grid-template-columns: 1fr; }
+}
