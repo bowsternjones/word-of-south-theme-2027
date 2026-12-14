@@ -1,6 +1,6 @@
 /* Tickets 2027 (page-tickets-2027.php). Builds on home-2027.css. */
 /* Intro: headline on the left, intro copy on the right (same as the membership and contact intros). */
-.w27 .t-intro { padding: 76px var(--gutter) 40px clamp(20px, 18vw, 260px); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.w27 .t-intro { padding: 76px var(--gutter) 40px clamp(20px, 18vw, 260px); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
 .w27 .t-intro h1 { font-size: clamp(3.6rem, 7.4vw, 7rem); max-width: none; margin: 0; }
 @media (max-width: 991px) { .w27 .t-intro { grid-template-columns: 1fr; padding-left: var(--gutter); } }
 .w27 .t-intro__text p { margin: 0; max-width: 44ch; font-size: 24px; line-height: 1.45; }
