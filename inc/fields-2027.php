@@ -252,7 +252,7 @@ We’re especially proud of our “mu-aushups”: authors and musicians appearin
 				'signup_btn_url' => array( 'Sign-up button link', 'text', '/sign-up-for-updates/', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
 				'sponsors_title' => array( 'Sponsors heading', 'text', 'Thank you to our sponsors', '' ),
 				'sponsors_btn1' => array( 'First button', 'text', 'Become a sponsor', '' ),
-				'sponsors_btn1_url' => array( 'First button link', 'text', 'mailto:wordofsouth@gmail.com?subject=Sponsorship%20signup', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
+				'sponsors_btn1_url' => array( 'First button link', 'text', 'mailto:wordofsouthfestival@gmail.com?subject=Sponsorship%20signup', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
 				'sponsors_btn2' => array( 'Second button', 'text', 'All sponsors', '' ),
 				'sponsors_btn2_url' => array( 'Second button link', 'text', '/sponsors/', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
 				'sponsors_note' => array( 'Sponsor note', 'textarea', 'Sponsors keep this festival free for everyone. Email <a href="mailto:wordofsouthfestival@gmail.com">wordofsouthfestival@gmail.com</a> to find out how.', '' ),
