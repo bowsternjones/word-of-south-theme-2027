@@ -65,7 +65,7 @@ $wos27_rel = static function ( $html ) {
 	</section>
 
 	<section class="w27-statement" aria-label="About the festival">
-		<p class="w27-display"><span class="w27-c-mag"><?php wos27_t( 'st1' ); ?></span> <?php wos27_t( 'st_and' ); ?> <span class="w27-c-teal"><?php wos27_t( 'st2' ); ?></span> <em class="w27-serif"><?php echo preg_replace( '/([\[\]])/', '<span class="w27-bracket">$1</span>', wos27_text( 'st_accent' ) ); ?></em></p>
+		<p class="w27-display"><span class="w27-c-gold"><?php wos27_t( 'st1' ); ?></span> <span class="w27-c-and"><?php wos27_t( 'st_and' ); ?></span> <span class="w27-c-blue"><?php wos27_t( 'st2' ); ?></span> <em class="w27-serif"><?php echo preg_replace( '/([\[\]])/', '<span class="w27-bracket">$1</span>', wos27_text( 'st_accent' ) ); ?></em></p>
 		<?php if ( trim( (string) wos27_val( 'about' ) ) ) : ?>
 			<div class="w27-about"><?php echo wp_kses_post( wpautop( wos27_val( 'about' ) ) ); ?></div>
 		<?php endif; ?>
@@ -91,7 +91,7 @@ $wos27_rel = static function ( $html ) {
 				$wos27_type  = strtolower( trim( (string) $wos27_type ) );
 				$wos27_label = isset( $wos27_types[ $wos27_type ] ) ? $wos27_types[ $wos27_type ] : null;
 				$wos27_modal = function_exists( 'get_field' ) ? get_field( 'modal_name', $wos27_id ) : '';
-				$wos27_link  = '/artists/' . ( $wos27_modal ? '#' . rawurlencode( $wos27_modal ) : '' );
+				$wos27_link  = '/2026-artists/' . ( $wos27_modal ? '#' . rawurlencode( $wos27_modal ) : '' );
 				?>
 				<li class="w27-artist">
 					<a href="<?php echo esc_url( $wos27_link ); ?>">
