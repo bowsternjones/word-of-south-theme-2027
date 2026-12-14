@@ -108,8 +108,8 @@
 	line-height: 1;
 	background: #fff;
 }
-.artists_thumb .w27-tag--music { background: #19B5A5; }
-.artists_thumb .w27-tag--words { background: #F6A623; }
+.artists_thumb .w27-tag--music { background: #17aeba; }
+.artists_thumb .w27-tag--words { background: #faa43e; }
 .artists_thumb .w27-tag--both { background: #fff; }
 .artists_thumb .w27-tag--art { background: #FBF6FA; }
 
@@ -169,7 +169,7 @@
 }
 
 .modalpoppy .artist_right a {
-	color: #F6A623;
+	color: #faa43e;
 	font-weight: 700;
 	text-underline-offset: 3px;
 }
@@ -408,8 +408,8 @@ body:has(.modalpoppy[class*="-on"]) .wrapper.fixed-top {
 	line-height: 1;
 	color: var(--ink-plum, #23013A);
 }
-.modalpoppy .artist_right .w27-tag--music { background: #19B5A5; }
-.modalpoppy .artist_right .w27-tag--words { background: #F6A623; }
+.modalpoppy .artist_right .w27-tag--music { background: #17aeba; }
+.modalpoppy .artist_right .w27-tag--words { background: #faa43e; }
 .modalpoppy .artist_right .w27-tag--both { background: #fff; }
 .modalpoppy .artist_right .w27-tag--art { background: #FBF6FA; }
 
