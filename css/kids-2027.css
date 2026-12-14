@@ -1,0 +1,75 @@
+/* Kids / Literacy Lane page (page-kids.php). Same content; styled in the 2027 look. */
+
+body.page-template-page-kids-php .content-area { padding: 40px 0 0; }
+
+body.page-template-page-kids-php h1.entry-title {
+	font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+	font-weight: 800;
+	font-size: clamp(3.4rem, 6vw, 6rem) !important;
+	line-height: .95;
+	text-transform: uppercase;
+	color: var(--ink-plum, #23013A);
+	text-align: center;
+	margin: 24px 0 32px;
+}
+
+body.page-template-page-kids-php .content-area p {
+	font-family: "Work Sans", sans-serif;
+	font-size: 18px;
+	line-height: 1.6;
+	color: var(--ink-plum, #23013A);
+}
+
+body.page-template-page-kids-php .content-area h2:not(.smaller-h2),
+body.page-template-page-kids-php .content-area h3 {
+	font-family: "Barlow Condensed", "Arial Narrow", sans-serif !important;
+	font-weight: 800;
+	font-size: clamp(2.4rem, 3.6vw, 3.6rem) !important;
+	line-height: 1;
+	text-transform: uppercase;
+	color: var(--ink-plum, #23013A);
+	margin: 36px 0 16px;
+}
+
+body.page-template-page-kids-php .content-area ul {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 24px;
+}
+
+body.page-template-page-kids-php .content-area ul li {
+	padding: 10px 0 10px 22px;
+	border-left: 4px solid var(--bracket-magenta, #E20280);
+	margin-bottom: 8px;
+	font-family: "Work Sans", sans-serif;
+	font-size: 17px;
+}
+
+/* Sponsor and partner logos: white tiles with a magenta frame, same as the sponsors page. */
+body.page-template-page-kids-php .kidssponsors h2 {
+	font-family: "Barlow Condensed", "Arial Narrow", sans-serif !important;
+	font-weight: 800;
+	font-size: clamp(2.4rem, 3.6vw, 3.6rem) !important;
+	text-transform: uppercase;
+	color: var(--ink-plum, #23013A);
+	margin: 56px 0 24px;
+}
+
+body.page-template-page-kids-php .kidssponsors .row > div > img {
+	display: block;
+	width: 100%;
+	height: 200px;
+	object-fit: contain;
+	box-sizing: border-box;
+	padding: 24px;
+	background: #fff;
+	border: 3px solid var(--bracket-magenta, #E20280);
+	margin-bottom: 20px;
+}
+
+body.page-template-page-kids-php .kidssponsors .row > div { display: flex; flex-direction: column; }
+body.page-template-page-kids-php .kidssponsors .row > div > img { flex: 1 0 auto; }
+
+@media (max-width: 767px) {
+	body.page-template-page-kids-php .kidssponsors .row > div > img { height: 150px; padding: 16px; }
+}

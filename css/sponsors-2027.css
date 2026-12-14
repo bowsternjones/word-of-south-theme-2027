@@ -1,0 +1,134 @@
+/* Sponsors page (page-sponsors.php). Same layout as before: presenting sponsor, then three tiers
+ * from largest (category 5) to smallest (category 7). Logos sit in brand tiles. */
+
+.w27 .w27-main,
+.w27-sponsors-page { background: var(--paper, #FBF6FA); }
+
+/* Page title, same treatment as the archive pages. */
+.sp-page h1,
+.sponsy-page h1,
+body.page-template-page-sponsors-php h1.serif {
+	font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+	font-weight: 800;
+	font-size: clamp(3.4rem, 6vw, 6rem);
+	line-height: .95;
+	text-transform: uppercase;
+	color: var(--ink-plum, #23013A);
+	text-align: center;
+	margin: 40px 0 28px;
+}
+
+/* Presenting sponsor label */
+body.page-template-page-sponsors-php h4.sp-presenting {
+	display: inline-block;
+	margin: 0 0 18px;
+	padding: 8px 16px 7px;
+	font-family: "Work Sans", sans-serif;
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: .14em;
+	text-transform: uppercase;
+	color: #fff;
+	background: var(--ink-plum, #23013A);
+}
+
+/* Logo tiles: white panel, magenta frame, logo centred. The tile is the link box. */
+body.page-template-page-sponsors-php #sponsorsimg,
+body.page-template-page-sponsors-php #sponsorsimgmd,
+body.page-template-page-sponsors-php #sponsorsimgsm {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #fff;
+	border: 3px solid var(--bracket-magenta, #E20280);
+	box-sizing: border-box;
+	margin: 0 0 20px;
+	transition: border-color .2s ease, transform .2s ease;
+}
+
+body.page-template-page-sponsors-php #sponsorsimg { padding: 36px; min-height: 220px; }
+body.page-template-page-sponsors-php #sponsorsimgmd { padding: 26px; min-height: 160px; }
+body.page-template-page-sponsors-php #sponsorsimgsm { padding: 18px; min-height: 110px; }
+
+body.page-template-page-sponsors-php #sponsorsimg img,
+body.page-template-page-sponsors-php #sponsorsimgmd img,
+body.page-template-page-sponsors-php #sponsorsimgsm img {
+	display: block;
+	max-width: 100%;
+	max-height: 180px;
+	width: auto;
+	height: auto;
+	object-fit: contain;
+	margin: 0 auto;
+}
+body.page-template-page-sponsors-php #sponsorsimgmd img { max-height: 130px; }
+body.page-template-page-sponsors-php #sponsorsimgsm img { max-height: 80px; }
+
+body.page-template-page-sponsors-php #sponsorsimg:hover,
+body.page-template-page-sponsors-php #sponsorsimgmd:hover,
+body.page-template-page-sponsors-php #sponsorsimgsm:hover {
+	border-color: var(--ink-plum, #23013A);
+	transform: translateY(-2px);
+}
+
+/* Each tier row gets a little more air so the hierarchy reads top to bottom. */
+body.page-template-page-sponsors-php .sponsy { margin-bottom: 24px; padding: 0 var(--gutter, 20px); }
+body.page-template-page-sponsors-php .sponsy .col-lg-4,
+body.page-template-page-sponsors-php .sponsy .col-lg-3,
+body.page-template-page-sponsors-php .sponsy .col-lg-2 { padding-left: 12px; padding-right: 12px; }
+
+/* Presenting sponsor block */
+body.page-template-page-sponsors-php .sponsy.text-center { text-align: center; }
+
+@media (max-width: 991px) {
+	body.page-template-page-sponsors-php #sponsorsimg { padding: 24px; min-height: 160px; }
+	body.page-template-page-sponsors-php #sponsorsimgmd { padding: 18px; min-height: 120px; }
+	body.page-template-page-sponsors-php #sponsorsimgsm { padding: 14px; min-height: 90px; }
+}
+
+/* Equal heights within each row: every column stretches to the tallest tile, and each tile fills its column. */
+body.page-template-page-sponsors-php .sponsy {
+	align-items: stretch;
+}
+
+body.page-template-page-sponsors-php .sponsy > [id="sponsorslg"] {
+	display: flex;
+	margin-bottom: 20px;
+}
+
+body.page-template-page-sponsors-php .sponsy > [id="sponsorslg"] > div {
+	flex: 1 1 auto;
+	width: 100%;
+	margin-bottom: 0;
+}
+
+/* Minimum heights fit the largest logo in each tier, so no tile is cut off and rows match. */
+body.page-template-page-sponsors-php #sponsorsimg { min-height: 260px; }
+body.page-template-page-sponsors-php #sponsorsimgmd { min-height: 190px; }
+body.page-template-page-sponsors-php #sponsorsimgsm { min-height: 124px; }
+
+@media (max-width: 991px) {
+	body.page-template-page-sponsors-php #sponsorsimg { min-height: 220px; }
+	body.page-template-page-sponsors-php #sponsorsimgmd { min-height: 160px; }
+	body.page-template-page-sponsors-php #sponsorsimgsm { min-height: 100px; }
+}
+
+/* Fixed tile heights per tier so every box in a row matches. Each height fits its largest logo
+ * (image max-height + padding + frame), so nothing is cut off. */
+body.page-template-page-sponsors-php #sponsorsimg { height: 260px; min-height: 0; }
+body.page-template-page-sponsors-php #sponsorsimgmd { height: 190px; min-height: 0; }
+body.page-template-page-sponsors-php #sponsorsimgsm { height: 124px; min-height: 0; }
+
+@media (max-width: 991px) {
+	body.page-template-page-sponsors-php #sponsorsimg { height: 220px; padding: 24px; }
+	body.page-template-page-sponsors-php #sponsorsimgmd { height: 160px; padding: 18px; }
+	body.page-template-page-sponsors-php #sponsorsimgsm { height: 100px; padding: 14px; }
+	body.page-template-page-sponsors-php #sponsorsimg img { max-height: 160px; }
+	body.page-template-page-sponsors-php #sponsorsimgmd img { max-height: 110px; }
+	body.page-template-page-sponsors-php #sponsorsimgsm img { max-height: 66px; }
+}
+
+/* More room between the title, presenting sponsor and the first tier. */
+body.page-template-page-sponsors-php h1.serif { margin-bottom: 48px; }
+body.page-template-page-sponsors-php h4.sp-presenting { margin-bottom: 28px; }
+body.page-template-page-sponsors-php .sponsy.text-center { margin-top: 72px; }
