@@ -228,7 +228,8 @@ window.addEventListener("load", (event) => {
 			for (let i = 0; i < links.length; i++) {
 				const href = links[i].href;
 				const id = links[i].id;
-				if (href) {
+				if (href && (id || !(href in result))) {
+					// keep the id-bearing link when a URL appears more than once (desktop and mobile copies)
 					result[href] = id || '';
 				}
 			}
