@@ -538,3 +538,6 @@ body:has(.modalpoppy[class*="-on"]) .wrapper.fixed-top {
 .modalpoppy .modal-content::-webkit-scrollbar-track { background: transparent; }
 .modalpoppy .modal-scroll::-webkit-scrollbar-thumb,
 .modalpoppy .modal-content::-webkit-scrollbar-thumb { background: #E9DDF1; border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
+
+/* Reserve the scrollbar space on archive pages, so opening a bio (which hides the page scrollbar) does not shift the layout. */
+html { scrollbar-gutter: stable; }
