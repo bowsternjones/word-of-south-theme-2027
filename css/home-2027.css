@@ -120,7 +120,7 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 .w27 .w27-badge__kick { font-weight: 700; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 8px; }
 .w27 .w27-badge__date, .w27 .w27-badge__year { font-family: var(--font-serif); font-size: 31px; line-height: 1.05; }
 .w27 .w27-logo { display: flex; align-items: center; margin-left: 224px; padding: 8px 0; }
-.w27 .w27-logo img { width: 228px; height: auto; }
+.w27 .w27-logo img { width: 275px; height: auto; }
 
 .w27 .w27-nav { margin-left: auto; display: flex; align-items: center; }
 .w27 .w27-menu { list-style: none; margin: 0 22px 0 0; padding: 0; display: flex; align-items: center; gap: 4px; }
@@ -347,7 +347,7 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 /* ---------- Responsive ---------- */
 @media (min-width: 1240px) and (max-width: 1439px) {
 	.w27 .w27-logo { margin-left: 216px; }
-	.w27 .w27-logo img { width: 186px; }
+	.w27 .w27-logo img { width: 230px; }
 	.w27 .w27-menu { margin-right: 12px; gap: 0; }
 	.w27 .w27-menu > li > a { padding: 0 10px; letter-spacing: .06em; font-size: 14px; background-position: 10px calc(100% - 26px); }
 	.w27 .w27-menu > li > a:hover, .w27 .w27-menu > li > a:focus-visible, .w27 .w27-menu > li.current-menu-item > a { background-size: calc(100% - 20px) 3px; }
@@ -378,11 +378,9 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 @media (max-width: 759px) {
 	body.w27 { --header-h: 64px; font-size: 17px; }
 	.w27 .w27-promo { font-size: 14px; }
-	.w27 .w27-badge { width: 126px; height: 96px; padding: 10px 0 0 12px; }
-	.w27 .w27-badge__kick { font-size: 11px; letter-spacing: .04em; margin-bottom: 4px; }
-	.w27 .w27-badge__date, .w27 .w27-badge__year { font-size: 18px; }
-	.w27 .w27-logo { margin-left: 132px; }
-	.w27 .w27-logo img { width: 120px; }
+	.w27 .w27-badge { display: none; }
+	.w27 .w27-logo { margin-left: var(--gutter); flex: 0 0 auto; }
+	.w27 .w27-logo img { width: 190px; flex: 0 0 auto; }
 	.w27 .w27-menu-toggle { padding: 0 14px; }
 	.w27 .w27-menu-toggle__label { display: none; }
 	.w27 .w27-tix { font-size: 21px; padding: 0 18px; }
