@@ -420,3 +420,11 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 /* Sits behind the grid and tiles, so it only shows in the band's overlap area below the grid. */
 .w27 .w27-artists::after { content: ""; position: absolute; left: -40px; right: -40px; bottom: 0; height: 170px; background: #04000B; z-index: -1; pointer-events: none; }
 
+
+/* Site-wide heading size: every h2 is 74px. The one-line sign-up subtitle is left out so it still fits on one line. */
+.w27 h2:not(.signup-body > h2:first-child) { font-size: 74px !important; }
+
+/* Page titles (h1) are 96px on every page except the homepage, whose hero title keeps its own size. */
+body.w27:not(.home) h1 { font-size: 96px !important; }
+/* Artist names on the archive pages are smaller than the site-wide 74px h2 rule. */
+body.w27 .artists_thumb a.desktop-links h2 { font-size: clamp(2.2rem, 2.8vw, 3.4rem) !important; text-align: left; line-height: 1.02; }
