@@ -23,6 +23,7 @@ get_header( '2027' );
 			<h2 class="w27-display"><?php wos27_t( 'fri_title' ); ?></h2>
 			<p><?php wos27_h( 'fri_text' ); ?></p>
 			<a class="v-go" href="<?php wos27_url( 'fri_link_url' ); ?>"><?php wos27_t( 'fri_link' ); ?></a>
+			<img src="<?php echo wos27_path( '/uploads/2026/02/4_The-Shaelyn-Band.jpg' ); ?>" width="727" height="535" alt="The Shaelyn Band">
 		</div>
 		<div class="v-day v-day--sat">
 			<h2 class="w27-display"><?php wos27_t( 'sat_title' ); ?></h2>
@@ -34,6 +35,7 @@ get_header( '2027' );
 			<h2 class="w27-display"><?php wos27_t( 'sun_title' ); ?></h2>
 			<p><?php wos27_h( 'sun_text' ); ?></p>
 			<a class="v-go" href="<?php wos27_url( 'sun_link_url' ); ?>"><?php wos27_t( 'sun_link' ); ?></a>
+			<img src="<?php echo wos27_path( '/uploads/2026/02/82_Rhett-DeVane-author-photo.jpg' ); ?>" width="727" height="535" alt="Rhett DeVane">
 		</div>
 	</section>
 	<?php wos27_welcome(); ?>

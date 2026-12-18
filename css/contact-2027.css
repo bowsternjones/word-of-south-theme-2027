@@ -3,12 +3,12 @@
 .w27 .c-intro h1 { font-size: clamp(3.6rem, 8.4vw, 8rem); margin: 0; }
 
 .w27 .c-ask { background: var(--bracket-magenta); color: #fff; clip-path: polygon(80px 0, 100% 30px, 100% 100%, 0 100%); padding: clamp(48px, 6vw, 96px) var(--gutter) clamp(48px, 6vw, 96px) clamp(96px, 10vw, 150px); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 64px); align-items: start; }
-.w27 .c-ask h2.w27-display { font-size: clamp(2.6rem, 4.4vw, 4.6rem); margin: 0; max-width: 14ch; }
+.w27 .c-ask h2.w27-display { font-size: clamp(2.6rem, 4.4vw, 4.6rem); margin: 0; max-width: 24ch; }
 .w27 .c-ask__text p { margin: 0 0 16px; font-size: 24px; line-height: 1.6; max-width: 60ch; }
 .w27 .c-ask__text p:last-child { margin-bottom: 0; }
 
 .w27 .c-list { padding: var(--section) var(--gutter); }
-.w27 .c-list__title { font-size: clamp(2.6rem, 4.4vw, 4.6rem); color: var(--ink-plum); margin: 0 0 32px; max-width: 26ch; }
+.w27 .c-list__title { font-size: clamp(2.6rem, 4.4vw, 4.6rem); color: var(--ink-plum); margin: 0 0 32px; max-width: 28ch; }
 .w27 .c-rows { margin: 0; }
 .w27 .c-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px 48px; align-items: baseline; padding: 24px 0; border-top: 2px solid var(--paper-2); }
 .w27 .c-row:last-child { border-bottom: 2px solid var(--paper-2); }

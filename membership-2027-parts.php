@@ -50,6 +50,7 @@ function wos27_perks() {
 				<li class="w27-display"><?php echo wp_kses_post( $perk ); ?></li>
 			<?php endforeach; ?>
 		</ul>
+		<script>(function(){var l=document.querySelectorAll('.m-perks li');if(!('IntersectionObserver' in window)||!l.length)return;l.forEach(function(e,i){e.classList.add('perk-js');e.style.setProperty('--i',i);});var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -30% 0px'});l.forEach(function(e){io.observe(e);});})();</script>
 	</section>
 	<?php
 }
@@ -67,10 +68,9 @@ function wos27_fee_note() {
 
 function wos27_closers() {
 	?>
-	<section class="m-gift">
-		<h2 class="w27-display"><?php wos27_t( 'gift_title' ); ?></h2>
+	<section class="m-gift" style="background-image: linear-gradient(rgba(18, 0, 31, .82), rgba(18, 0, 31, .82)), url('<?php echo esc_url( get_theme_file_uri( '_img/swirlysat.jpg' ) ); ?>');">
 		<p><?php wos27_h( 'gift_text' ); ?></p>
-		<a class="w27-btn w27-btn--gold" href="<?php wos27_url( 'gift_btn_url' ); ?>"><?php wos27_t( 'gift_btn' ); ?></a>
+		<h2 class="w27-display"><?php wos27_t( 'gift_title' ); ?></h2>
 	</section>
 	<section class="m-check">
 		<div>

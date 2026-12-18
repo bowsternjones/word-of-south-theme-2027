@@ -525,3 +525,19 @@ body:has(.modalpoppy[class*="-on"]) .wrapper.fixed-top {
 @media (min-width: 769px) {
 	.artfeedmobile { display: none !important; }
 }
+
+/* Bio modal scrollbar: light lavender thumb. Standard properties for Firefox and Chromium; WebKit pseudo-elements for Safari. */
+.modalpoppy .modal-scroll,
+.modalpoppy .modal-content {
+	scrollbar-width: thin;
+	scrollbar-color: #E9DDF1 transparent;
+}
+.modalpoppy .modal-scroll::-webkit-scrollbar,
+.modalpoppy .modal-content::-webkit-scrollbar { width: 10px; background: transparent; }
+.modalpoppy .modal-scroll::-webkit-scrollbar-track,
+.modalpoppy .modal-content::-webkit-scrollbar-track { background: transparent; }
+.modalpoppy .modal-scroll::-webkit-scrollbar-thumb,
+.modalpoppy .modal-content::-webkit-scrollbar-thumb { background: #E9DDF1; border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
+
+/* Reserve the scrollbar space on archive pages, so opening a bio (which hides the page scrollbar) does not shift the layout. */
+html { scrollbar-gutter: stable; }
