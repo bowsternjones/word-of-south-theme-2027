@@ -322,7 +322,7 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 .w27 .w27-sponsors { padding: var(--section) var(--gutter); text-align: center; background: #fff; --focus: var(--ink-plum); }
 .w27 .w27-sponsors h2 { font-size: clamp(2.6rem, 5vw, 4.8rem); color: var(--ink-plum); }
 .w27 .w27-presented { display: grid; justify-items: center; gap: 10px; margin: clamp(40px, 5vw, 64px) auto 0; }
-.w27 .w27-about { max-width: 65ch; margin: clamp(40px, 5vw, 64px) auto 0; font-size: 19px; line-height: 1.65; text-align: center; }
+.w27 .w27-about { max-width: 65ch; margin: clamp(40px, 5vw, 64px) auto 0; font-size: 19px; line-height: 1.65; text-align: left; }
 .w27 .w27-statement .w27-about p { font-size: inherit; color: inherit; max-width: none; margin: 0 0 1em; }
 .w27 .w27-statement .w27-about p:last-child { margin-bottom: 0; }
 .w27 .w27-presented span { font-family: var(--font-serif); font-style: italic; font-size: 24px; color: var(--text-soft); }

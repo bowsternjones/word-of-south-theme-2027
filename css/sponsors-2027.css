@@ -132,3 +132,11 @@ body.page-template-page-sponsors-php #sponsorsimgsm { height: 124px; min-height:
 body.page-template-page-sponsors-php h1.serif { margin-bottom: 48px; }
 body.page-template-page-sponsors-php h4.sp-presenting { margin-bottom: 28px; }
 body.page-template-page-sponsors-php .sponsy.text-center { margin-top: 72px; }
+
+/* Tier columns: 4 across (large), 5 across (medium), 8 across (small), on desktop. Container widened to fit them. */
+@media (min-width: 992px) {
+	body.page-template-page-sponsors-php .container { max-width: 1400px; }
+	body.page-template-page-sponsors-php .sponsy .col-lg-4 { flex: 0 0 25%; max-width: 25%; }
+	body.page-template-page-sponsors-php .sponsy .col-lg-3 { flex: 0 0 20%; max-width: 20%; }
+	body.page-template-page-sponsors-php .sponsy .col-lg-2 { flex: 0 0 12.5%; max-width: 12.5%; }
+}
