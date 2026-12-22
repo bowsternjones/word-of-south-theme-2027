@@ -311,10 +311,10 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 	clip-path: polygon(0 clamp(24px, 3vw, 44px), 100% 0, 100% 100%, 0 100%);
 	padding-top: calc(var(--section) + 20px) !important;
 	position: relative; margin-top: calc(-1 * clamp(24px, 3vw, 44px));
-	display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: end;
+	display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; justify-items: center; text-align: center;
 	padding: var(--section) var(--gutter); background: var(--ink-plum); color: #fff;
 }
-.w27 .w27-signup h2 { font-size: clamp(3.2rem, 7vw, 7rem); max-width: 11ch; }
+.w27 .w27-signup h2 { font-size: clamp(3.2rem, 7vw, 7rem); max-width: none; margin: 0; }
 .w27 .w27-signup p { margin: 0 0 24px; font-size: 20px; max-width: 32ch; color: #E9DDF1; }
 .w27 .w27-signup p.w27-signup__copy { margin: 0 0 24px; font-size: 24px; line-height: 1.45; max-width: 34ch; }
 
@@ -428,3 +428,7 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 body.w27:not(.home) h1 { font-size: 96px !important; }
 /* Artist names on the archive pages are smaller than the site-wide 74px h2 rule. */
 body.w27 .artists_thumb a.desktop-links h2 { font-size: clamp(2.2rem, 2.8vw, 3.4rem) !important; text-align: left; line-height: 1.02; }
+
+/* Homepage sign-up: headline centred with the button centred beneath it. */
+.w27 .w27-signup__side { display: flex; justify-content: center; }
+.w27 .w27-signup .w27-btn { width: auto; }

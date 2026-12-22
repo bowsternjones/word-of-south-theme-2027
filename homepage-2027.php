@@ -135,7 +135,6 @@ $wos27_rel = static function ( $html ) {
 	<section class="w27-signup" aria-labelledby="w27-signup-title">
 		<h2 id="w27-signup-title" class="w27-display"><?php wos27_t( 'signup_title' ); ?></h2>
 		<div class="w27-signup__side">
-			<p class="w27-signup__copy"><?php wos27_h( 'signup_text' ); ?></p>
 			<a class="w27-btn w27-btn--mag" href="<?php wos27_url( 'signup_btn_url' ); ?>"><?php wos27_t( 'signup_btn' ); ?></a>
 		</div>
 	</section>

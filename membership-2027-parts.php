@@ -69,12 +69,12 @@ function wos27_fee_note() {
 function wos27_closers() {
 	?>
 	<section class="m-gift" style="background-image: linear-gradient(rgba(18, 0, 31, .82), rgba(18, 0, 31, .82)), url('<?php echo esc_url( get_theme_file_uri( '_img/swirlysat.jpg' ) ); ?>');">
-		<p><?php wos27_h( 'gift_text' ); ?></p>
-		<h2 class="w27-display"><?php wos27_t( 'gift_title' ); ?></h2>
+		<h2 class="w27-display m-gift__lead"><?php wos27_h( 'gift_text' ); ?></h2>
+		<p class="m-gift__title"><?php wos27_t( 'gift_title' ); ?></p>
 	</section>
 	<section class="m-check">
 		<div>
-			<h2 class="w27-display"><?php wos27_t( 'check_title' ); ?></h2>
+			<h3 class="w27-display"><?php wos27_t( 'check_title' ); ?></h3>
 			<address><?php echo nl2br( wp_kses_post( implode( "\n", wos27_lines( 'address' ) ) ), false ); ?></address>
 		</div>
 		<div>
