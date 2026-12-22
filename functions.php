@@ -170,3 +170,15 @@ function single_artist_mobile($atts = array()) {
     }
 }
 add_shortcode('single_artist_mobile','single_artist_mobile');
+/*
+ * Image srcset URLs saved with an absolute http:// host break on https pages (mixed content).
+ * Make them relative so each image loads from the same origin as the page.
+ */
+add_filter( 'wp_calculate_image_srcset', function ( $sources ) {
+	foreach ( (array) $sources as $w => $source ) {
+		if ( ! empty( $source['url'] ) ) {
+			$sources[ $w ]['url'] = preg_replace( '#^https?://[^/]+#i', '', $source['url'] );
+		}
+	}
+	return $sources;
+}, 20 );

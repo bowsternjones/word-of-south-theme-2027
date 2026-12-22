@@ -37,12 +37,15 @@
 .w27 .v-intro h1 { font-size: clamp(3.6rem, 8.4vw, 8rem); max-width: 10ch; }
 .w27 .v-intro p { max-width: 34ch; margin: 0; font-size: 24px; line-height: 1.45; }
 .w27 .v-days { display: grid; grid-template-columns: 1fr 1.25fr 1fr; }
-.w27 .v-day { padding: 44px var(--block-x, clamp(24px, 3vw, 48px)) 56px; display: flex; flex-direction: column; align-items: flex-start; }
+.w27 .v-day { padding: 44px var(--block-x, clamp(24px, 3vw, 48px)) 40px; display: flex; flex-direction: column; align-items: flex-start; }
+.w27 .v-day p { margin: 0; min-height: 53px; }
+.w27 .v-day h2.w27-display { margin: 0 0 24px; }
+.w27 .v-day .v-go { margin-bottom: 36px; }
 .w27 .w27-main .v-day h2.w27-display { font-size: clamp(3.4rem, 6.4vw, 6rem); }
-.w27 .v-day--fri { background: var(--bracket-magenta); color: #fff; clip-path: polygon(80px 0, 100% 30px, 100% 100%, 0 100%); padding-left: 96px; padding-top: 72px; }
+.w27 .v-day--fri { background: var(--bracket-magenta); color: #fff; clip-path: polygon(80px 0, 100% 30px, 100% 100%, 0 100%); padding-left: 96px; padding-top: 44px; }
 .w27 .v-day--sat { background: var(--gold); color: var(--ink-plum); }
 .w27 .v-day--sun { background: var(--teal); color: var(--ink-plum); }
-.w27 .v-day img { width: 100%; height: 240px; object-fit: cover; margin-top: 28px; }
+.w27 .v-day img { width: 100%; height: 240px; object-fit: cover; margin-top: auto; }
 .w27 .v-go { margin-top: 10px; font-weight: 700; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 
 /* Shared closers */

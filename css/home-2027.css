@@ -120,7 +120,7 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 .w27 .w27-badge__kick { font-weight: 700; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 8px; }
 .w27 .w27-badge__date, .w27 .w27-badge__year { font-family: var(--font-serif); font-size: 31px; line-height: 1.05; }
 .w27 .w27-logo { display: flex; align-items: center; margin-left: 224px; padding: 8px 0; }
-.w27 .w27-logo img { width: 228px; height: auto; }
+.w27 .w27-logo img { width: 275px; height: auto; }
 
 .w27 .w27-nav { margin-left: auto; display: flex; align-items: center; }
 .w27 .w27-menu { list-style: none; margin: 0 22px 0 0; padding: 0; display: flex; align-items: center; gap: 4px; }
@@ -311,10 +311,10 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 	clip-path: polygon(0 clamp(24px, 3vw, 44px), 100% 0, 100% 100%, 0 100%);
 	padding-top: calc(var(--section) + 20px) !important;
 	position: relative; margin-top: calc(-1 * clamp(24px, 3vw, 44px));
-	display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: end;
+	display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; justify-items: center; text-align: center;
 	padding: var(--section) var(--gutter); background: var(--ink-plum); color: #fff;
 }
-.w27 .w27-signup h2 { font-size: clamp(3.2rem, 7vw, 7rem); max-width: 11ch; }
+.w27 .w27-signup h2 { font-size: clamp(3.2rem, 7vw, 7rem); max-width: none; margin: 0; }
 .w27 .w27-signup p { margin: 0 0 24px; font-size: 20px; max-width: 32ch; color: #E9DDF1; }
 .w27 .w27-signup p.w27-signup__copy { margin: 0 0 24px; font-size: 24px; line-height: 1.45; max-width: 34ch; }
 
@@ -322,7 +322,7 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 .w27 .w27-sponsors { padding: var(--section) var(--gutter); text-align: center; background: #fff; --focus: var(--ink-plum); }
 .w27 .w27-sponsors h2 { font-size: clamp(2.6rem, 5vw, 4.8rem); color: var(--ink-plum); }
 .w27 .w27-presented { display: grid; justify-items: center; gap: 10px; margin: clamp(40px, 5vw, 64px) auto 0; }
-.w27 .w27-about { max-width: 65ch; margin: clamp(40px, 5vw, 64px) auto 0; font-size: 19px; line-height: 1.65; text-align: center; }
+.w27 .w27-about { max-width: 65ch; margin: clamp(40px, 5vw, 64px) auto 0; font-size: 19px; line-height: 1.65; text-align: left; }
 .w27 .w27-statement .w27-about p { font-size: inherit; color: inherit; max-width: none; margin: 0 0 1em; }
 .w27 .w27-statement .w27-about p:last-child { margin-bottom: 0; }
 .w27 .w27-presented span { font-family: var(--font-serif); font-style: italic; font-size: 24px; color: var(--text-soft); }
@@ -347,7 +347,7 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 /* ---------- Responsive ---------- */
 @media (min-width: 1240px) and (max-width: 1439px) {
 	.w27 .w27-logo { margin-left: 216px; }
-	.w27 .w27-logo img { width: 186px; }
+	.w27 .w27-logo img { width: 230px; }
 	.w27 .w27-menu { margin-right: 12px; gap: 0; }
 	.w27 .w27-menu > li > a { padding: 0 10px; letter-spacing: .06em; font-size: 14px; background-position: 10px calc(100% - 26px); }
 	.w27 .w27-menu > li > a:hover, .w27 .w27-menu > li > a:focus-visible, .w27 .w27-menu > li.current-menu-item > a { background-size: calc(100% - 20px) 3px; }
@@ -378,11 +378,9 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 @media (max-width: 759px) {
 	body.w27 { --header-h: 64px; font-size: 17px; }
 	.w27 .w27-promo { font-size: 14px; }
-	.w27 .w27-badge { width: 126px; height: 96px; padding: 10px 0 0 12px; }
-	.w27 .w27-badge__kick { font-size: 11px; letter-spacing: .04em; margin-bottom: 4px; }
-	.w27 .w27-badge__date, .w27 .w27-badge__year { font-size: 18px; }
-	.w27 .w27-logo { margin-left: 132px; }
-	.w27 .w27-logo img { width: 120px; }
+	.w27 .w27-badge { display: none; }
+	.w27 .w27-logo { margin-left: var(--gutter); flex: 0 0 auto; }
+	.w27 .w27-logo img { width: 190px; flex: 0 0 auto; }
 	.w27 .w27-menu-toggle { padding: 0 14px; }
 	.w27 .w27-menu-toggle__label { display: none; }
 	.w27 .w27-tix { font-size: 21px; padding: 0 18px; }
@@ -422,3 +420,15 @@ body.w27 .w27-sr { position: absolute; width: 1px; height: 1px; overflow: hidden
 /* Sits behind the grid and tiles, so it only shows in the band's overlap area below the grid. */
 .w27 .w27-artists::after { content: ""; position: absolute; left: -40px; right: -40px; bottom: 0; height: 170px; background: #04000B; z-index: -1; pointer-events: none; }
 
+
+/* Site-wide heading size: every h2 is 74px. The one-line sign-up subtitle is left out so it still fits on one line. */
+.w27 h2:not(.signup-body > h2:first-child) { font-size: 74px !important; }
+
+/* Page titles (h1) are 96px on every page except the homepage, whose hero title keeps its own size. */
+body.w27:not(.home) h1 { font-size: 96px !important; }
+/* Artist names on the archive pages are smaller than the site-wide 74px h2 rule. */
+body.w27 .artists_thumb a.desktop-links h2 { font-size: clamp(2.2rem, 2.8vw, 3.4rem) !important; text-align: left; line-height: 1.02; }
+
+/* Homepage sign-up: headline centred with the button centred beneath it. */
+.w27 .w27-signup__side { display: flex; justify-content: center; }
+.w27 .w27-signup .w27-btn { width: auto; }

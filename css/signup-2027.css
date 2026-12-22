@@ -11,8 +11,8 @@
 .signup-title {
 	font-family: "Barlow Condensed", "Arial Narrow", sans-serif !important;
 	font-weight: 800;
-	font-size: clamp(3.4rem, 6vw, 6rem);
-	line-height: .95;
+	font-size: clamp(2.6rem, 4.2vw, 4rem);
+	line-height: 1;
 	text-transform: uppercase;
 	color: var(--ink-plum, #23013A);
 	margin: 0 0 24px;
@@ -21,10 +21,10 @@
 .signup-body > p:first-child {
 	font-family: "DM Serif Display", serif;
 	font-style: italic;
-	font-size: clamp(2rem, 2.8vw, 2.6rem);
+	font-size: clamp(1.5rem, 2vw, 1.85rem);
 	color: var(--bracket-magenta, #E20280);
 	margin: 0 0 16px;
-	line-height: 1.2;
+	line-height: 1.3;
 }
 
 .signup-body > p {
@@ -141,4 +141,13 @@
 .signup-body input.nf-element[type="button"]:focus {
 	background: #a80160 !important;
 	color: #fff !important;
+}
+
+/* Subtitle inside the body (the "You Could Win…" heading). */
+.signup-body > h2:first-child { font-size: clamp(1.5rem, 2vw, 1.9rem); line-height: 1.25; margin: 0 0 16px; }
+
+/* Desktop: the subtitle stays on one line; the form column is widened to fit it. */
+@media (min-width: 760px) {
+	.signup-wrap { max-width: 900px; }
+	.signup-body > h2:first-child { white-space: nowrap; font-size: clamp(1.6rem, 2.4vw, 2.1rem) !important; }
 }

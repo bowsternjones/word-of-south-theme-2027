@@ -15,9 +15,12 @@
 
 .w27 .m-perks { padding: var(--section) var(--gutter); }
 .w27 .m-perks ul { list-style: none; margin: 40px 0 0; padding: 0; }
-.w27 .m-perks li { padding: 20px 0; border-top: 3px solid var(--paper-2); font-size: clamp(2rem, 4.6vw, 4.4rem); color: var(--ink-plum); }
-.w27 .m-perks li:nth-child(1) { color: var(--bracket-magenta); }
-.w27 .m-perks li:nth-child(3) { color: var(--teal-deep); }
+.w27 .m-perks li { --perk: var(--ink-plum); padding: 20px 0; border-top: 3px solid var(--paper-2); font-size: clamp(2rem, 4.6vw, 4.4rem); color: var(--perk); }
+.w27 .m-perks li:nth-child(1) { --perk: var(--bracket-magenta); }
+.w27 .m-perks li:nth-child(3) { --perk: var(--teal); }
+/* Scroll highlight: lines start light grey and fade to full colour, one after another, as they come into view. */
+.w27 .m-perks li.perk-js { color: #B9B1C2; transition: color .9s ease; transition-delay: calc(var(--i, 0) * 180ms); }
+.w27 .m-perks li.perk-js.is-in { color: var(--perk); }
 
 .w27 .m-list { list-style: none; margin: 18px 0 0; padding: 0; }
 .w27 .m-list li { padding: 10px 0; border-top: 1px solid color-mix(in srgb, currentColor 28%, transparent); }
@@ -40,11 +43,15 @@
 }
 .w27 .m-fee a, .w27 .m-list a { text-underline-offset: 3px; font-weight: 700; }
 
-.w27 .m-gift { padding: var(--section) var(--gutter); background: var(--ink-plum-deep); color: #fff; text-align: center; }
-.w27 .w27-main .m-gift h2.w27-display { color: #fff; max-width: 20ch; margin: 0 auto 20px; }
-.w27 .m-gift p { margin: 0 auto 32px; max-width: 55ch; }
-.w27 .m-check { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 80px); padding: var(--section) var(--gutter); }
-.w27 .m-check address { margin-top: 24px; font-style: normal; font-weight: 700; font-size: 26px; }
+.w27 .m-gift { padding: var(--section) var(--gutter); color: #fff; text-align: center; background-color: var(--ink-plum-deep); background-size: cover; background-position: center; }
+.w27 .w27-main .m-gift p.m-gift__title { color: #fff; max-width: 800px; margin: 0 auto 32px; font-family: var(--font-body); font-size: 18px; font-weight: 400; line-height: 1.45; letter-spacing: normal; text-transform: none; }
+.w27 .m-gift p { margin: 0 auto 20px; max-width: 1000px; font-family: var(--font-display); font-size: clamp(2.6rem, 4.4vw, 4.6rem); line-height: 1.1; }
+.w27 .w27-main .m-gift h2.m-gift__lead { color: #fff; margin: 0 auto 20px; max-width: 1000px; font-family: var(--font-display); line-height: 1.1; text-transform: uppercase; letter-spacing: normal; }
+.w27 .m-check { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: start; padding: 56px var(--gutter); border-top: 2px solid var(--paper-2); }
+.w27 .w27-main .m-check h3.w27-display { font-size: 28px; color: var(--ink-plum); margin: 0 0 14px; font-family: var(--font-body); font-weight: 600; letter-spacing: normal; text-transform: uppercase; line-height: 1.3; }
+.w27 .m-check address { margin: 0; font-style: normal; font-weight: 400; font-size: 18px; line-height: 1.6; color: var(--ink-plum); }
+.w27 .m-check > div > p { margin: 0 0 12px; font-size: 16px; line-height: 1.6; color: #5B4B66; }
+.w27 .m-check .m-privacy { font-size: 14px; color: #7A6A85; }
 .w27 .m-privacy { font-size: 15px; color: var(--text-soft); }
 
 /* Sustaining Members names page */
@@ -62,3 +69,67 @@
 	.w27 .m-intro { padding-top: 110px; }
 	.w27 .m-levelhead { clip-path: polygon(40px 0, 100% 18px, 100% 100%, 0 100%); padding-left: 56px; }
 }
+
+/* Tier bands: price and buttons stacked in the left column; the perks take the rest of the band, split into two columns. */
+.w27 .m-band { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); grid-template-rows: auto 1fr; align-items: start; }
+.w27 .m-band > div:nth-child(1) { grid-column: 1; grid-row: 1; }
+.w27 .m-band > div:nth-child(2) { grid-column: 2; grid-row: 1 / span 2; }
+.w27 .m-band > div:nth-child(3) { grid-column: 1; grid-row: 2; }
+.w27 .m-band .m-list { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 40px; }
+@media (max-width: 760px) {
+	.w27 .m-band { grid-template-columns: 1fr; grid-template-rows: none; }
+	.w27 .m-band > div:nth-child(n) { grid-column: 1; grid-row: auto; }
+	.w27 .m-band .m-list { grid-template-columns: 1fr; }
+}
+
+/* Perk rows share one height, so the two columns keep an even rhythm. */
+.w27 .m-band .m-list { grid-auto-rows: 1fr; }
+/* Perks text size, all bands. */
+.w27 .m-band .m-list li { font-size: 24px; line-height: 1.4; }
+
+/* Tiers as three cards side by side. Header: price and name. Body: perks with check marks. Footer: payment buttons. */
+.w27 #levels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; padding: 0 var(--gutter) var(--section); background: var(--ink-plum); }
+.w27 #levels .m-levelhead { grid-column: 1 / -1; background: none; clip-path: none; padding: 56px 0 32px; }
+.w27 #levels .m-fee { grid-column: 1 / -1; color: #fff; }
+.w27 .m-band { display: flex; flex-direction: column; padding: 0; gap: 0; grid-template-columns: none; grid-template-rows: none; align-items: stretch; clip-path: polygon(48px 0, 100% 0, 100% 100%, 0 100%); }
+.w27 .m-band > div:nth-child(n) { grid-column: auto; grid-row: auto; }
+.w27 .m-band > div:nth-child(1) { padding: 48px 40px 28px 56px; }
+.w27 .m-band h3 { line-height: 1.1; }
+.w27 .m-band > div:nth-child(2) { padding: 0 32px; flex: 1 1 auto; }
+.w27 .m-band > div:nth-child(3) { padding: 28px 32px 40px; margin-top: 28px; }
+.w27 .m-band .m-list { display: block; margin: 0; }
+.w27 .m-band .m-list li { font-size: 19px; line-height: 1.45; padding: 10px 0 10px 34px; border-top: 0; position: relative; }
+.w27 .m-band .m-list li::before { content: "\2713"; position: absolute; left: 0; top: 9px; font-weight: 800; }
+.w27 .m-band .m-pay .w27-btn { width: 100%; }
+.w27 .m-band .m-buy { display: grid; gap: 12px; }
+@media (max-width: 960px) {
+	.w27 #levels { grid-template-columns: 1fr; }
+}
+
+/* Cards: square corners. The angled plum band sits behind the levels title; the page behind its cut-out is white. */
+.w27 #levels { background: transparent; }
+.w27 .m-band { clip-path: none; }
+.w27 #levels .m-levelhead { background: var(--ink-plum); clip-path: polygon(80px 0, 100% 30px, 100% 100%, 0 100%); padding: 56px var(--gutter) 32px; margin: 0 calc(-1 * var(--gutter)); }
+.w27 #levels .m-fee { color: #fff; }
+@media (max-width: 760px) {
+	.w27 #levels .m-levelhead { clip-path: polygon(40px 0, 100% 18px, 100% 100%, 0 100%); padding-left: 56px; }
+}
+
+/* Plum panel behind the tier cards only. The angled title band keeps the white page behind its cut-out. */
+.w27 #levels { isolation: isolate; position: relative; }
+.w27 #levels::before { content: ""; position: absolute; z-index: -1; grid-column: 1 / 4; grid-row: 2 / 4; left: calc(-1 * var(--gutter)); right: calc(-1 * var(--gutter)); top: 0; bottom: 0; background: var(--ink-plum); }
+
+/* Title band a shade darker than the plum panel behind the cards, so its angled edge reads. */
+.w27 #levels .m-levelhead { background: var(--ink-plum-deep); }
+
+/* Cards sit flush under the title band. Column gap stays; the row gap above the cards is removed. */
+.w27 #levels { row-gap: 0; }
+.w27 #levels .m-levelhead { margin-bottom: 0; }
+
+/* Tier section: no bottom padding, so the cards end where the section ends. */
+.w27 #levels { padding-bottom: 0; }
+.w27 #levels .m-fee { padding-bottom: 0; margin-bottom: 0; }
+
+/* "Choose your level" jumps to the tier section smoothly (membership page only). */
+html:has(#levels) { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html:has(#levels) { scroll-behavior: auto; } }
