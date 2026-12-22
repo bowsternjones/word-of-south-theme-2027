@@ -215,6 +215,34 @@ Doubletree | https://www.hilton.com/en/hotels/thlapdt-doubletree-tallahassee/?SE
 				'signup_btn_url' => array( 'Sign-up button link', 'text', '/sign-up-for-updates/', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
 			),
 		),
+		'page-bookclub-2027.php' => array(
+			'Meetings' => array(
+				'meet_title' => array( 'Meetings heading', 'text', 'Meeting times', '' ),
+				'meet_text' => array( 'Meeting times', 'textarea', 'Date: TBD', 'One meeting per line.' ),
+				'meet_note' => array( 'Note under the times', 'textarea', 'From January to April, we’ll be hosting a variety of community events leading up to a special author meet-and-greet at the Word of South Festival.', '' ),
+			),
+			'The book' => array(
+				'book_label' => array( 'Small label', 'text', '2026 One Book Tally selection', '' ),
+				'book_title' => array( 'Book title', 'text', 'Playground', '' ),
+				'book_author' => array( 'Author', 'text', 'Richard Powers', '' ),
+				'book_text' => array( 'About the book', 'textarea', 'Playground by Richard Powers is a sweeping novel of four intertwined lives, the vast open ocean, and the impossible choices that test the limits of humanity.', '' ),
+			),
+			'One Book Tally' => array(
+				'intro' => array( 'Introduction', 'textarea', "We believe that communities that read together, grow together. Out of this belief, Let’s Read!, Midtown Reader’s charitable initiative in partnership with the Community Foundation of North Florida, Word of South Festival of Literature and Music, and Leon County Library System, is excited to announce: One Book Tally.\n\nOne Book Tally invites our community to read, discuss, and connect over one book.\n\nTo make sure everyone has access, Let’s Read! will be gifting 2,000 copies of Playground to local libraries, colleges, and community spaces. We can’t wait to read with you and celebrate the power of a great story!", 'Leave a blank line between paragraphs.' ),
+			),
+			'Distribution locations' => array(
+				'places_title' => array( 'Locations heading', 'text', 'Distribution locations', '' ),
+				'places' => array( 'Locations', 'textarea', "Midtown Reader | 1123 Thomasville Rd, Tallahassee, FL 32303
+Leon County Library Bruce J. Host Northeast Branch | 5513 Thomasville Rd, Tallahassee, FL 32312
+Leon County Library Dr. B.L. Perry, Jr. Branch | 2817 South Adam Street, Tallahassee, FL 32301
+Leon County Library Eastside Branch | 1583 Pedrick Road, Tallahassee, FL 32317
+Leon County Library Jane G. Sauls Fort Braden Branch | 16327 Blountstown Highway, Tallahassee, FL 32310
+Leon County Library Lake Jackson Branch | 3840 N Monroe St Apartment 300, Tallahassee, FL 32303
+Leon County Library LeRoy Collins Leon County Main Library | 200 West Park Avenue, Tallahassee, FL 32301
+Leon County Library Woodville Branch | 8000 Old Woodville Road, Tallahassee, FL 32305
+Florida State University Strozier Library | 116 Honors Way, Tallahassee, FL 32304", 'One per line: Name | Address' ),
+			),
+		),
 		'homepage-2027.php' => array(
 			'Three blocks' => array(
 				'b1_title' => array( 'Left heading', 'text', 'Level up your weekend', '' ),
@@ -240,7 +268,7 @@ Doubletree | https://www.hilton.com/en/hotels/thlapdt-doubletree-tallahassee/?SE
 
 We’re especially proud of our “mu-aushups”: authors and musicians appearing together (some of whom have never met), as well as our cookbook authors, kids programming and musical performances of every genre--we’ve got gospel and HipHop, pop and bluegrass, jazz and country, Americana and R&B. Bring the whole family, and come see what’s down South!', 'Shown under the sponsor logo. Leave a blank line between paragraphs.' ),
 				'artists_title' => array( 'Artists heading', 'text', '2026 Artists', '' ),
-				'artists' => array( 'Featured artists', 'relationship', array( 11298, 11430, 11472, 11517 ), 'Drag to reorder.' ),
+				'artists' => array( 'Featured artists', 'relationship', array( 11298, 11430, 11472, 11517 ), 'Pick up to four. Drag to reorder.' ),
 				'artists_all' => array( 'All artists link', 'text', 'All Artists', '' ),
 				'artists_all_url' => array( 'All artists link address', 'text', '/artists/', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
 				'zoom' => array( 'Large line over the photos', 'text', 'A festival of literature & music since 2015', '' ),
@@ -387,6 +415,9 @@ add_action(
 						$field['post_type']     = array( 'post' );
 						$field['filters']       = array( 'search' );
 						$field['return_format'] = 'id';
+						if ( 'artists' === $name ) {
+							$field['max'] = 4;
+						}
 					}
 					$fields[] = $field;
 				}

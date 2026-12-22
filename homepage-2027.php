@@ -16,7 +16,7 @@ defined( 'ABSPATH' ) || exit;
 get_header( '2027' );
 
 // Featured artists. Title, photo, link and type come from each post.
-$wos27_artists = array_filter( array_map( 'intval', (array) wos27_val( 'artists' ) ) );
+$wos27_artists = array_slice( array_filter( array_map( 'intval', (array) wos27_val( 'artists' ) ) ), 0, 4 );
 
 // ACF artist_type: stored keys (music, author, both, artist) or their labels.
 $wos27_types = array(

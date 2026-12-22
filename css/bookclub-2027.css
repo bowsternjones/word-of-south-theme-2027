@@ -1,0 +1,57 @@
+/* Word of South Book Club (page-bookclub-2027.php). */
+
+.w27 .bc-banner { background: #fff; }
+.w27 .bc-banner img { width: 100%; max-width: 1200px; height: auto; margin: 0 auto; }
+
+.w27 .bc-intro { padding: clamp(48px, 6vw, 88px) var(--gutter) clamp(32px, 4vw, 56px); text-align: center; }
+.w27 .bc-intro h1 { margin: 0 auto; max-width: 900px; color: var(--ink-plum); }
+
+.w27 .bc-key {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+	gap: 24px;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 var(--gutter);
+}
+.w27 .bc-card { padding: clamp(28px, 4vw, 56px); color: #fff; }
+.w27 .bc-card--meet { background: var(--ink-plum); }
+.w27 .bc-card--book { background: var(--bracket-magenta); }
+.w27 .bc-card h2 { color: #fff; margin: 0 0 20px; }
+.w27 .bc-card p { margin: 0; }
+.w27 .bc-times { list-style: none; margin: 0 0 20px; padding: 0; }
+.w27 .bc-times li {
+	font-family: var(--font-display);
+	font-weight: 800;
+	font-size: clamp(2rem, 3.4vw, 2.8rem);
+	line-height: 1.15;
+	text-transform: uppercase;
+	color: var(--gold);
+}
+.w27 .bc-card p.bc-label { margin-bottom: 12px; font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; }
+.w27 .bc-card p.bc-author { margin-bottom: 16px; font-family: var(--font-serif); font-style: italic; font-size: 26px; }
+
+.w27 .bc-about { max-width: 760px; margin: 0 auto; padding: clamp(56px, 7vw, 96px) var(--gutter); text-align: left; font-size: 20px; line-height: 1.65; }
+.w27 .bc-about p { margin: 0 0 1em; }
+.w27 .bc-about p:last-child { margin: 0; }
+
+.w27 .bc-places { background: var(--paper-2); padding: clamp(56px, 7vw, 96px) var(--gutter); }
+.w27 .bc-places h2 { margin: 0 0 40px; text-align: center; color: var(--ink-plum); }
+.w27 .bc-places ul {
+	list-style: none;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+	gap: 0 40px;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0;
+}
+.w27 .bc-places li { padding: 20px 0; border-top: 2px solid var(--ink-plum); }
+.w27 .bc-places strong { display: block; margin-bottom: 4px; color: var(--ink-plum); }
+.w27 .bc-places span { display: block; color: var(--text-soft); }
+
+/* Phones: the site-wide 96px / 74px headings are wider than the screen here. */
+@media (max-width: 600px) {
+	body.w27:not(.home) .bc-page h1 { font-size: 64px !important; }
+	body.w27 .bc-page h2.w27-display { font-size: 48px !important; }
+}

@@ -24,16 +24,17 @@ if ( ! defined( 'WOS_SHOW_TICKETS' ) ) {
 }
 
 require get_stylesheet_directory() . '/inc/fields-2027.php';
+require get_stylesheet_directory() . '/inc/artist-archive.php';
 
 /**
  * Archive artist pages (2015-2026) share the 2027 header and footer; these are their templates.
  */
 function wos27_is_artist_archive() {
-	return is_page_template( array( 'page-artists15.php', 'page-artists16.php', 'page-artists17.php', 'page-artists18.php', 'page-artists19.php', 'page-artists19_safe.php', 'page-artists20-open.php', 'page-artists20.php', 'page-artists21.php', 'page-artists22.php', 'page-artists23.php', 'page-artists24.php', 'page-artists25.php', 'page-artists26.php', 'page-artistsmodal.php' ) );
+	return is_page_template( array( 'page-artist-archive.php', 'page-artists15.php', 'page-artists16.php', 'page-artists17.php', 'page-artists18.php', 'page-artists19.php', 'page-artists20.php', 'page-artists21.php', 'page-artists22.php', 'page-artists23.php', 'page-artists24.php', 'page-artists25.php', 'page-artists26.php' ) );
 }
 
 function wos27_is_template() {
-	return is_page_template( array( 'homepage-2027.php', 'page-visit-2027.php', 'page-member.php', 'page-members-names.php', 'page-contact-2027.php', 'page-tickets-2027.php', 'page-venue-2027.php' ) );
+	return is_page_template( array( 'homepage-2027.php', 'page-visit-2027.php', 'page-member.php', 'page-members-names.php', 'page-contact-2027.php', 'page-tickets-2027.php', 'page-venue-2027.php', 'page-bookclub-2027.php' ) );
 }
 
 add_filter( 'body_class', function ( $classes ) {
@@ -85,6 +86,9 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'wos27', $uri . '/css/home-2027.css', array(), filemtime( $dir . '/css/home-2027.css' ) );
 	if ( is_page_template( array( 'page-member.php', 'page-members-names.php' ) ) ) {
 		wp_enqueue_style( 'wos27-member', $uri . '/css/member-2027.css', array( 'wos27' ), filemtime( $dir . '/css/member-2027.css' ) );
+	}
+	if ( is_page_template( 'page-bookclub-2027.php' ) ) {
+		wp_enqueue_style( 'wos27-bookclub', $uri . '/css/bookclub-2027.css', array( 'wos27' ), filemtime( $dir . '/css/bookclub-2027.css' ) );
 	}
 	if ( is_page_template( 'page-venue-2027.php' ) ) {
 		wp_enqueue_style( 'wos27-venue', $uri . '/css/venue-2027.css', array( 'wos27' ), filemtime( $dir . '/css/venue-2027.css' ) );
