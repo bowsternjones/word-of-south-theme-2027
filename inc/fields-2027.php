@@ -240,7 +240,7 @@ Doubletree | https://www.hilton.com/en/hotels/thlapdt-doubletree-tallahassee/?SE
 
 We’re especially proud of our “mu-aushups”: authors and musicians appearing together (some of whom have never met), as well as our cookbook authors, kids programming and musical performances of every genre--we’ve got gospel and HipHop, pop and bluegrass, jazz and country, Americana and R&B. Bring the whole family, and come see what’s down South!', 'Shown under the sponsor logo. Leave a blank line between paragraphs.' ),
 				'artists_title' => array( 'Artists heading', 'text', '2026 Artists', '' ),
-				'artists' => array( 'Featured artists', 'relationship', array( 11298, 11430, 11472, 11517 ), 'Drag to reorder.' ),
+				'artists' => array( 'Featured artists', 'relationship', array( 11298, 11430, 11472, 11517 ), 'Pick up to four. Drag to reorder.' ),
 				'artists_all' => array( 'All artists link', 'text', 'All Artists', '' ),
 				'artists_all_url' => array( 'All artists link address', 'text', '/artists/', 'A page on this site like /schedule/, a full web address, or mailto:name@example.com' ),
 				'zoom' => array( 'Large line over the photos', 'text', 'A festival of literature & music since 2015', '' ),
@@ -387,6 +387,9 @@ add_action(
 						$field['post_type']     = array( 'post' );
 						$field['filters']       = array( 'search' );
 						$field['return_format'] = 'id';
+						if ( 'artists' === $name ) {
+							$field['max'] = 4;
+						}
 					}
 					$fields[] = $field;
 				}
